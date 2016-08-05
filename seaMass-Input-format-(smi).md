@@ -1,5 +1,3 @@
-# seaMass Input File Format (smi)
-
 This format can be used to process data through seaMass that cannot be converted to mzMLb with proteowizard. The format is based on netCDF4-compatible HDF5. This format is very close to seaMass' internal processing format; while seaMass performs some data transformation from mzMLb to its internal representation, in this generic format it is the users job to ensure that the input is exactly how seaMass requires _e.g._ input data consists of a number of bin locations (_i.e._ denoted by a start and end _m/z_) and ion counts for each bin. Please create your input file with the following HDF5 datasets in the HDF5 root folder (the data type of each dataset is unimportant):
 
 ## 1-dimensional data
