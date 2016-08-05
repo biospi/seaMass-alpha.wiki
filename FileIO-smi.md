@@ -10,7 +10,7 @@ This format can be used to process data through seaMass that cannot be converted
 
 ## 2- or more dimensional data
 
-* `bin_counts` and `bin_locations`: As above but please concatenate spectra sorted by acquisition time into a single 1-dimensional vector.
+* `bin_counts` and `bin_locations`: As above but please sort spectra by acquisition time and concatenate into a single 1-dimensional vector.
 
 * `spectrum_index`: A 1-dimensional vector of length equal to the number of input spectra. Contains the start index (zero-based indexing) of each spectrum in the 'bin_counts' dataset. Note, since `bin_locations` contains one extra value per spectrum, the start index of the i'th spectrum here is given by `spectrum_index[i] + i`
 
