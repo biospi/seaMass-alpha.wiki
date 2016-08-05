@@ -12,10 +12,10 @@ This format can be used to process data through seaMass that cannot be converted
 
 * `bin_counts` and `bin_locations`: As above but please sort spectra by acquisition time and concatenate into a single 1-dimensional vector.
 
-* `spectrum_index`: A 1-dimensional vector of length equal to the number of input spectra. Contains the start index (zero-based indexing) of each spectrum in the 'bin_counts' dataset. Note, since `bin_locations` contains one extra value per spectrum, the start index of the i'th spectrum here is given by `spectrum_index[i] + i`
+* `spectrum_index`: A 1-dimensional vector of length equal to the number of input spectra. Contains the start index (zero-based indexing) of each spectrum in the `bin_counts` dataset. Note, since `bin_locations` contains one extra value per spectrum, the start index of the i'th spectrum here is given by `spectrum_index[i] + i`
 
 * `start_scan_times`: If only a single extra dimension (e.g. retention time for standard LC-MS or ion mobility time for IMS without chromatography), this is a 1-dimensional vector of length equal to the number of input spectra containing the start scan time for each spectrum. If there are multiple extra dimensions, simply make into a 2-dimensional dataset with an extra column for the spectrum start times of each extra dimension.  
 
 * `finish_scan_times`: Same as `start_scan_times` but for the finish times for each spectrum.
 
-* `exposures`: An optional 1-dimensional vector of length equal to the number of input spectra. This contains the fraction of the sample actually exposed to the detector. By default this is `1.0` denoting that all the sample is exposed, but in cases where automatic gain control (AGC) is used, this can vary from spectrum to spectrum.
+* `exposures`: An optional 1-dimensional vector of length equal to the number of input spectra. This contains the fraction of the sample actually exposed to the detector. By default this is `1.0` for all spectra denoting that all the sample is exposed, but in cases where automatic gain control (AGC) is used, this can vary from spectrum to spectrum.
