@@ -9,5 +9,5 @@
 
 ### Generic IO file formats (for any other application)
 * [[seaMass Input format (smi)]]
-* [[seaMass Output format (smo)]] _)temporary)
+* [[seaMass Output format (smo)]] _(temporary)_
 * seaMass Visualisable output format (smv)
