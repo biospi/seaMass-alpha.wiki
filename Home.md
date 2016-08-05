@@ -4,7 +4,7 @@
 
 mzML
 * mzML binary input format (mzMLb)
-* mzML visualisable output format (mzMLv)
+* mzML output format (mzMLo)
 
 Generic IO formats (for any other application)
 * seaMass Input format (smi) 
