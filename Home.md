@@ -8,4 +8,4 @@
 
 ### Generic IO file formats (for any other application)
 * [[seaMass Input format (smi)]]
-* seaMass Output format (smo)
+* [[seaMass Output format (smo)]]
