@@ -4,11 +4,11 @@ This format can be used to process data through seaMass that cannot be converted
 
 * `bin_counts`: A 1-dimensional vector of the (ion) counts at each data point, sorted by increasing location.
 
-* `bin_locations`: A 1-dimensional vector with length equal to the length of `bin_counts + 1`. Contains the start _m/z_ for each bin followed by the end _m/z_ for the last bin. 
+* `bin_edges`: A 1-dimensional vector with length equal to the length of `bin_counts + 1`. Contains the start _m/z_ for each bin followed by the end _m/z_ for the last bin. 
 
 ## 2- or more dimensional data
 
-* `bin_counts` and `bin_locations`: As above but please sort spectra by acquisition time and concatenate into a single 1-dimensional vector.
+* `bin_counts` and `bin_edges`: As above but please sort spectra by acquisition time and concatenate into a single 1-dimensional vector.
 
 * `spectrum_index`: A 1-dimensional vector of length equal to the number of input spectra. Contains the start index (zero-based indexing) of each spectrum in the `bin_counts` dataset. Note, since `bin_locations` contains one extra value per spectrum, the start index of the i'th spectrum here is given by `spectrum_index[i] + i`
 
