@@ -6,6 +6,8 @@ This format can be used to process data through seaMass that cannot be converted
 
 * `bin_edges`: A 1-dimensional vector with length equal to the length of `bin_counts + 1`. Contains the start _m/z_ for each bin followed by the end _m/z_ for the last bin. 
 
+* `exposures`: An optional 1-dimensional vector of length one. This contains the fraction of the sample actually exposed to the detector. By default this is `1.0`, but can be less where automatic gain control (AGC) is used.
+
 ## 2- or more dimensional data
 
 * `bin_counts` and `bin_edges`: As above but please sort spectra by acquisition time and concatenate into a single 1-dimensional vector.
